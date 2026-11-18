@@ -50,10 +50,8 @@ references/  Fontes e materiais de estudo
 
 ## Ferramentas utilizadas
 
-- Jira — gestão de backlog e acompanhamento das atividades;
-- Confluence — documentação do projeto;
-- Miro — mapeamento de jornadas e organização visual;
-- GitHub — versionamento e organização dos estudos.
+![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white)![Miro](https://img.shields.io/badge/Miro-%23F2CA02.svg?style=for-the-badge&logo=miro&logoColor=black) 
+![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 
 ## Organização dos estudos
 
